@@ -1,0 +1,7 @@
+# Install local packages in editable mode
+-e ../wf/wrdata
+-e ../wf/fracTime
+-e ../wf/wrtrade
+
+# Install this package
+-e .
